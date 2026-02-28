@@ -1,6 +1,6 @@
 Package: AgeTopicModels
 Title: Inferring Age-Dependent Disease Topic from Diagnosis Data
-Version: 0.1.0
+Version: 0.3.0
 Authors@R: 
     person("Xilin", "Jiang", , "jiangxilin1@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0001-6773-9182"))
@@ -20,8 +20,9 @@ Description: We propose an age-dependent topic modelling (ATM) model,
     References: Jiang (2023) <doi:10.1038/s41588-023-01522-8>.
 License: MIT + file LICENSE
 Depends: R (>= 3.5)
-Imports: dplyr, ggplot2, ggrepel, grDevices, gtools, magrittr, pROC,
-        reshape2, rlang, stats, stringr, tibble, tidyr, utils
+Imports: data.table, dplyr, ggplot2, ggrepel, grDevices, gtools,
+        magrittr, pROC, reshape2, rlang, stats, stringr, tibble, tidyr,
+        utils
 Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Encoding: UTF-8
@@ -29,8 +30,8 @@ LazyData: true
 LazyDataCompression: xz
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-10-16 18:35:44 UTC; xj262
+Packaged: 2026-02-28 12:00:26 UTC; xj262
 Author: Xilin Jiang [aut, cre] (ORCID: <https://orcid.org/0000-0001-6773-9182>)
 Maintainer: Xilin Jiang <jiangxilin1@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-10-21 17:50:11 UTC
+Date/Publication: 2026-02-28 12:20:02 UTC

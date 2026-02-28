@@ -1,3 +1,10 @@
+# AgeTopicModels 0.3.0
+* Speed up the internal process. 
+
+# AgeTopicModels 0.2.0
+* throw an informative error for age outside range. 
+* throw an informative RAM size requested. 
+
 # AgeTopicModels 0.1.0
 
 * Initial CRAN submission.

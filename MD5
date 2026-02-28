@@ -1,8 +1,8 @@
-668e0b5f74254e692b4d029cecb6e79e *DESCRIPTION
+26b80f661b2d3ea547f94c5f8427d9c7 *DESCRIPTION
 d6c45addfe5971f5701668b518434ab0 *LICENSE
 9583f9d244e28ec8c4b73587b0423d30 *NAMESPACE
-2762d3c586d38b588ddff3158cfcde1b *NEWS.md
-72e9303313e30e19baf6dd21fda71234 *R/ATM_inference.R
+8c7066e7bd8a7b9a0375160904cc5eae *NEWS.md
+b04c26fcd26df5e01c55e112b495cc09 *R/ATM_inference.R
 8fdda6b4d41782ed4a3c65fd4fc2d848 *R/ATM_plot.R
 c7f3d2f4cc4d879e8b89083c3b479ae5 *R/ATM_prediction.R
 0eda3b8fa4bad65585d12ce96b8eba11 *R/ATM_simulations.R
@@ -12,10 +12,10 @@ ed5f0ceef7ad589367da2512f486d1d3 *R/AgeTopicModels-package.R
 ad4cb58955b1e9656ddb0e7f1219a536 *R/globals.R
 b56ff2b193ecba52f9ec7f3b10cca008 *R/utils-pipe.R
 b1b98a4cc2bbdb9c0a9d99de03315a28 *R/zzz-imports.R
-75983eac199510a16d1ede27b3aefc89 *README.md
+c1d5e92a111059121224181fad28a7ea *README.md
 76161b65639451c966be75488458b3c3 *build/partial.rdb
-c64e248cfdf8aa33912f8dd45d08ef21 *data/HES_age_example.rda
-feabd5d54bf5f91b10b65c44de8602f4 *data/HES_icd10_example.rda
+943a527cca7c25f56a87394b078dfd7d *data/HES_age_example.rda
+909d3f197448ba0be2d7934c38cc715e *data/HES_icd10_example.rda
 468a33994fdab016977229d5efa15625 *data/SNOMED_ICD10CM.rda
 372a780a22f356acfb1d9d2031c4773d *data/UKB_349_disease.rda
 67187575af8657fcca777e3171f201b1 *data/UKB_HES_10topics.rda
@@ -52,7 +52,7 @@ cf20910b3a2a24aac309988360a5dd0a *man/simulate_genetic_disease_from_topic.Rd
 3d1c82b90c44937bc513da25300fc372 *man/wrapper_ATM.Rd
 58163d97beeec9b37087cbf321d4ddf7 *man/wrapper_LFA.Rd
 6cee64534141738e5c6885a1263322e0 *tests/testthat.R
-ccdf198984872c4aec8c8eb73ad99b15 *tests/testthat/test-inference.R
+1d63066ef488db17ea4c885e2527c0f0 *tests/testthat/test-inference.R
 dca2c049600c4d20bdc6c12fb564ba56 *tests/testthat/test-lfa.R
 2849a63b5eece66c921041dbb5788230 *tests/testthat/test-prediction.R
 a3d80ae675b9a56ee41c64f2ae2d9266 *tests/testthat/test-simulated_data.R

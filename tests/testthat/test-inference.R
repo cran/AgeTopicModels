@@ -50,3 +50,37 @@ test_that("inference wrapper", {
 #   expect_gt(mean(corr_topics), 0.7)
 # })
 
+test_that("reporting error in the data", {
+  set.seed(19940110)
+  HES_age_small_sample <- HES_age_example %>%
+    dplyr::slice_sample(prop = 0.1)
+  # add zeros and negative values to the data
+  size_df <- dim(HES_age_small_sample)[1]
+  ids_0 <- sample(1:size_df,size = 100)
+  ids_negative <- sample(1:size_df,size = 100)
+  ids_NA <- sample(1:size_df,size = 100)
+  HES_age_small_sample$age_diag[ids_0] <- 0
+  HES_age_small_sample$age_diag[ids_negative] <- -99
+
+  ####################
+  # test the stop will give the correct error
+  expect_error(wrapper_ATM(HES_age_small_sample, topic_num = 10, CVB_num = 1))
+  HES_age_small_sample <- age_imputation(HES_age_small_sample)
+  results <- wrapper_ATM(HES_age_small_sample, topic_num = 10, CVB_num = 1)
+
+  HES_age_small_sample <- HES_age_example %>%
+    dplyr::slice_sample(prop = 0.1)
+  HES_age_small_sample$age_diag[ids_NA] <- NA
+  expect_error(wrapper_ATM(HES_age_small_sample, topic_num = 10, CVB_num = 1))
+  HES_age_small_sample <- age_imputation(HES_age_small_sample)
+  results <- wrapper_ATM(HES_age_small_sample, topic_num = 10, CVB_num = 1)
+
+  ######## infer individual profile
+  HES_age_small_sample <- HES_age_example %>%
+    dplyr::slice_sample(prop = 0.1)
+  HES_age_small_sample$age_diag[ids_negative] <- 90
+  weights_individual <- loading2weights(HES_age_small_sample)
+  HES_age_small_sample$age_diag <- NA
+  expect_error(loading2weights(HES_age_small_sample))
+})
+
